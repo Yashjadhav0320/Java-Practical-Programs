@@ -51,5 +51,7 @@ public class Assignment15 {
         d2.getvalue();
         d2.showdistance();
         d2.display();
+        
     }
+    
 }
